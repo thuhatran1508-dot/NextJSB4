@@ -10,33 +10,45 @@
 !.yarn/releases
 !.yarn/versions
 
-# testing
-/coverage
-
-# next.js
-/.next/
-/out/
+# Next.js build output
+/.next
+/out
 
 # production
 /build
 
-# misc
-.DS_Store
-*.pem
+# local env files
+.env
+.env.*
 
-# debug
+# logs
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files (can opt-in for committing if needed)
-.env
-.env.local
+# editor settings
+.vscode/
+.idea/
 
-# vercel
-.vercel
+# OS files
+.DS_Store
+Thumbs.db
 
-# typescript
+# Firebase / local tooling
+.firebase
+firebase-debug.log
+
+# TypeScript
 *.tsbuildinfo
 next-env.d.ts
+
+# Storybook / jest coverage
+/coverage
+
+# Optional npm cache files
+npm-debug.log*
+
+# misc
+*.pem
+*.local
